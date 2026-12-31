@@ -23,6 +23,7 @@ A practical engineering reference for shipping **Model Context Protocol (MCP)** 
 - **[C2PA Content Credentials Specification](https://c2pa.org/specifications/specifications/2.1/index.html)** — Cryptographic provenance standard for AI-generated video, audio, and images.
 - **[EU AI Act Sentinel 2-Minute Risk Classifier](https://aiact.dynonode.com)** — Client-side deterministic classifier + Annex IV / Art. 50 conformity blueprint.
 - **[DynoNode Studio (Brand-Vault Locked 9:16 Video Ads)](https://studio.dynonode.com)** — URL-to-video ad workflow with built-in C2PA / Art. 50 provenance.
+- **[NeoMundi AI Act & GDPR evidence examples](https://github.com/neomundi-io/ai-act-rgpd)** — Documents how to inspect example technical evidence for AI governance, including the scope and limits of each record.
 
 ## 4. Consumer Withdrawal & Bounded SaaS FinOps
 
