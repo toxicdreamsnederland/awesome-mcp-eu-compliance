@@ -9,6 +9,7 @@ A practical engineering reference for shipping **Model Context Protocol (MCP)** 
 - **[DynoNode Commerce, Site Readiness & FinOps MCP](https://github.com/toxicdreamsnederland/dynonode-mcp)** — Stateless Streamable-HTTP MCP (`https://www.dynonode.com/mcp`) with 6 zero-install tools (`scan_site_readiness`, `estimate_llm_agent_cost`, `verify_withdrawal_compliance`, `get_dynonode_catalog`, `recommend_dynonode_solution`, `get_instant_checkout_link`).
 - **[SQLPulse MCP](https://github.com/toxicdreamsnederland/sqlpulse-mcp)** — Zero-LLM read-only SQL firewall, automatic client-side PII redactor (emails, IBANs, JWTs), ESR `EXPLAIN` index advisor & CI migration lock linter for PostgreSQL, MySQL 8+, and SQLite ([Docs](https://sqlpulse.dynonode.com)).
 - **[DynoNode WCAG 2.2 AA & EU AI Act Compliance MCP](https://github.com/toxicdreamsnederland/dynonode-compliance-mcp)** — Remote HTTPS MCP (`https://wcag.dynonode.com/mcp`) + composite GitHub Action for automated accessibility & AI Act CI gates.
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** — Gives MCP clients access to the NeoMundi measurement API and validates the response contract.
 
 ## 2. Accessibility (WCAG 2.2 Level AA · EU EAA · US ADA Title III)
 
